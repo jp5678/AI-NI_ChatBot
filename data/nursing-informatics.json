@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:59:55.886Z",
+  "generatedAt": "2026-12-19T23:39:03.924Z",
   "currentYear": 2026,
   "latestCompleteYear": 2025,
   "comparisonYear": 2020,
@@ -96,7 +96,7 @@
       },
       {
         "year": 2026,
-        "count": 221,
+        "count": 222,
         "partial": true
       }
     ]
@@ -118,19 +118,19 @@
         "name": "상호운용성 (FHIR·HIE)",
         "area": "02",
         "query": "(\"FHIR\"[tiab] OR \"health information exchange\"[tiab] OR \"interoperability\"[tiab]) AND (health[tiab] OR nurs*[tiab])",
-        "latest": 878,
+        "latest": 879,
         "prior": 384,
-        "changePct": 128.6,
+        "changePct": 128.9,
         "cagrPct": 18
       },
       {
         "name": "전자건강기록 (EHR·EMR)",
         "area": "03",
         "query": "(\"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab]) AND nurs*[tiab]",
-        "latest": 696,
+        "latest": 695,
         "prior": 451,
-        "changePct": 54.3,
-        "cagrPct": 9.1
+        "changePct": 54.1,
+        "cagrPct": 9
       },
       {
         "name": "원격간호 (telehealth)",
@@ -210,7 +210,7 @@
       },
       {
         "year": 2026,
-        "count": 560,
+        "count": 561,
         "partial": true
       }
     ]
