@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T01:00:12.294Z",
+  "generatedAt": "2026-12-25T00:57:53.128Z",
   "currentYear": 2026,
   "latestCompleteYear": 2025,
   "comparisonYear": 2020,
@@ -96,7 +96,7 @@
       },
       {
         "year": 2026,
-        "count": 228,
+        "count": 230,
         "partial": true
       }
     ]
@@ -210,7 +210,7 @@
       },
       {
         "year": 2026,
-        "count": 573,
+        "count": 578,
         "partial": true
       }
     ]
