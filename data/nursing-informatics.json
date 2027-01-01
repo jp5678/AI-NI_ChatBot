@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T01:26:18.698Z",
-  "currentYear": 2026,
-  "latestCompleteYear": 2025,
-  "comparisonYear": 2020,
+  "generatedAt": "2027-01-01T01:44:39.546Z",
+  "currentYear": 2027,
+  "latestCompleteYear": 2026,
+  "comparisonYear": 2021,
   "sources": [
     {
       "name": "PubMed E-utilities",
@@ -18,21 +18,21 @@
   ],
   "notes": [
     "PubMed 건수는 검색 시점의 색인 상태에 따라 달라질 수 있습니다. 색인 지연으로 최근 연도는 이후 증가할 수 있습니다.",
-    "진행 중인 연도(2026)는 부분 집계이므로 추세 계산에서 제외했습니다.",
+    "진행 중인 연도(2027)는 부분 집계이므로 추세 계산에서 제외했습니다.",
     "검색식은 제목·초록(tiab) 기준이며, 주제 정의에 따라 건수가 달라집니다. 절대 수치보다 상대적 추세로 해석하십시오."
   ],
   "kpi": {
-    "latestYear": 2025,
-    "latestCount": 130,
-    "baseYear": 2020,
-    "baseCount": 69,
-    "changePct": 88.4,
-    "cagrPct": 13.5,
+    "latestYear": 2026,
+    "latestCount": 233,
+    "baseYear": 2021,
+    "baseCount": 114,
+    "changePct": 104.4,
+    "cagrPct": 15.4,
     "direction": "증가 우세",
     "topTopic": "간호 인공지능",
-    "topTopicCount": 1172,
+    "topTopicCount": 2029,
     "fastestTopic": "간호 인공지능",
-    "fastestTopicChange": 781.2,
+    "fastestTopicChange": 835,
     "trialsTotal": 22218
   },
   "trend": {
@@ -97,55 +97,60 @@
       {
         "year": 2026,
         "count": 233,
+        "partial": false
+      },
+      {
+        "year": 2027,
+        "count": 5,
         "partial": true
       }
     ]
   },
   "topics": {
-    "latestYear": 2025,
-    "priorYear": 2020,
+    "latestYear": 2026,
+    "priorYear": 2021,
     "rows": [
       {
         "name": "간호 인공지능",
         "area": "05",
         "query": "(\"machine learning\"[tiab] OR \"artificial intelligence\"[tiab] OR \"deep learning\"[tiab]) AND nurs*[tiab]",
-        "latest": 1172,
-        "prior": 133,
-        "changePct": 781.2,
-        "cagrPct": 54.5
+        "latest": 2029,
+        "prior": 217,
+        "changePct": 835,
+        "cagrPct": 56.4
       },
       {
         "name": "상호운용성 (FHIR·HIE)",
         "area": "02",
         "query": "(\"FHIR\"[tiab] OR \"health information exchange\"[tiab] OR \"interoperability\"[tiab]) AND (health[tiab] OR nurs*[tiab])",
-        "latest": 879,
-        "prior": 384,
-        "changePct": 128.9,
-        "cagrPct": 18
+        "latest": 1364,
+        "prior": 400,
+        "changePct": 241,
+        "cagrPct": 27.8
       },
       {
         "name": "전자건강기록 (EHR·EMR)",
         "area": "03",
         "query": "(\"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab]) AND nurs*[tiab]",
-        "latest": 695,
-        "prior": 451,
-        "changePct": 54.1,
-        "cagrPct": 9
+        "latest": 883,
+        "prior": 522,
+        "changePct": 69.2,
+        "cagrPct": 11.1
       },
       {
         "name": "원격간호 (telehealth)",
         "area": "07",
         "query": "(\"telehealth\"[tiab] OR \"telenursing\"[tiab] OR \"telemedicine\"[tiab]) AND nurs*[tiab]",
-        "latest": 556,
-        "prior": 379,
-        "changePct": 46.7,
-        "cagrPct": 8
+        "latest": 673,
+        "prior": 483,
+        "changePct": 39.3,
+        "cagrPct": 6.9
       },
       {
         "name": "생성형 AI·LLM",
         "area": "06",
         "query": "(\"large language model*\"[tiab] OR \"ChatGPT\"[tiab] OR \"generative artificial intelligence\"[tiab]) AND nurs*[tiab]",
-        "latest": 278,
+        "latest": 591,
         "prior": 0,
         "changePct": null,
         "cagrPct": null
@@ -154,28 +159,28 @@
         "name": "환자안전·간호민감지표",
         "area": "09",
         "query": "(\"patient safety\"[tiab] OR \"nurse-sensitive\"[tiab]) AND (informatics[tiab] OR \"electronic health record*\"[tiab])",
-        "latest": 252,
-        "prior": 119,
-        "changePct": 111.8,
-        "cagrPct": 16.2
+        "latest": 399,
+        "prior": 176,
+        "changePct": 126.7,
+        "cagrPct": 17.8
       },
       {
         "name": "표준 간호용어체계",
         "area": "02",
         "query": "(\"SNOMED\"[tiab] OR \"ICNP\"[tiab] OR \"LOINC\"[tiab] OR \"standardized nursing terminolog*\"[tiab])",
-        "latest": 221,
-        "prior": 123,
-        "changePct": 79.7,
-        "cagrPct": 12.4
+        "latest": 324,
+        "prior": 142,
+        "changePct": 128.2,
+        "cagrPct": 17.9
       },
       {
         "name": "임상의사결정지원 (CDSS)",
         "area": "03",
         "query": "\"clinical decision support\"[tiab] AND nurs*[tiab]",
-        "latest": 155,
-        "prior": 61,
-        "changePct": 154.1,
-        "cagrPct": 20.5
+        "latest": 307,
+        "prior": 62,
+        "changePct": 395.2,
+        "cagrPct": 37.7
       }
     ]
   },
@@ -210,7 +215,12 @@
       },
       {
         "year": 2026,
-        "count": 590,
+        "count": 591,
+        "partial": false
+      },
+      {
+        "year": 2027,
+        "count": 28,
         "partial": true
       }
     ]
