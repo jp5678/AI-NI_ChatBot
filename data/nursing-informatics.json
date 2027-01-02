@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T01:44:39.546Z",
+  "generatedAt": "2027-01-02T01:45:41.635Z",
   "currentYear": 2027,
   "latestCompleteYear": 2026,
   "comparisonYear": 2021,
@@ -30,9 +30,9 @@
     "cagrPct": 15.4,
     "direction": "증가 우세",
     "topTopic": "간호 인공지능",
-    "topTopicCount": 2029,
+    "topTopicCount": 2030,
     "fastestTopic": "간호 인공지능",
-    "fastestTopicChange": 835,
+    "fastestTopicChange": 835.5,
     "trialsTotal": 22218
   },
   "trend": {
@@ -114,27 +114,27 @@
         "name": "간호 인공지능",
         "area": "05",
         "query": "(\"machine learning\"[tiab] OR \"artificial intelligence\"[tiab] OR \"deep learning\"[tiab]) AND nurs*[tiab]",
-        "latest": 2029,
+        "latest": 2030,
         "prior": 217,
-        "changePct": 835,
+        "changePct": 835.5,
         "cagrPct": 56.4
       },
       {
         "name": "상호운용성 (FHIR·HIE)",
         "area": "02",
         "query": "(\"FHIR\"[tiab] OR \"health information exchange\"[tiab] OR \"interoperability\"[tiab]) AND (health[tiab] OR nurs*[tiab])",
-        "latest": 1364,
+        "latest": 1366,
         "prior": 400,
-        "changePct": 241,
+        "changePct": 241.5,
         "cagrPct": 27.8
       },
       {
         "name": "전자건강기록 (EHR·EMR)",
         "area": "03",
         "query": "(\"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab]) AND nurs*[tiab]",
-        "latest": 883,
+        "latest": 884,
         "prior": 522,
-        "changePct": 69.2,
+        "changePct": 69.3,
         "cagrPct": 11.1
       },
       {
@@ -150,7 +150,7 @@
         "name": "생성형 AI·LLM",
         "area": "06",
         "query": "(\"large language model*\"[tiab] OR \"ChatGPT\"[tiab] OR \"generative artificial intelligence\"[tiab]) AND nurs*[tiab]",
-        "latest": 591,
+        "latest": 592,
         "prior": 0,
         "changePct": null,
         "cagrPct": null
@@ -215,7 +215,7 @@
       },
       {
         "year": 2026,
-        "count": 591,
+        "count": 592,
         "partial": false
       },
       {
